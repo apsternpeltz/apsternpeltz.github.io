@@ -56,6 +56,11 @@ h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.3rem 0 1.5rem;letter-spacing:-.01e
 .card h4{margin:0 0 .4rem;color:var(--blue);font-size:1rem}
 .card p{margin:0;font-size:.92rem;color:var(--muted)}
 .card .ic{font-size:1.4rem}
+.figure{margin:1.4rem 0 0;background:var(--soft);border-radius:18px;padding:1.2rem;display:grid;grid-template-columns:1.3fr 1fr;gap:1.5rem;align-items:center}
+.figure img{width:100%;height:auto;border-radius:12px;background:#fff;display:block}
+.figure h4{margin:0 0 .5rem;color:var(--blue)}
+.figure ul{margin:0 0 1rem;padding-left:1.1rem;color:var(--muted);font-size:.92rem}
+@media(max-width:760px){.figure{grid-template-columns:1fr}}
 .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem}
 @media(max-width:760px){.about-grid{grid-template-columns:1fr}.hero-grid{grid-template-columns:1fr}.photo{order:-1;max-width:200px;margin-bottom:1rem}nav.bar .links a:not(.cta){display:none}}
 .panel{background:var(--soft);border-radius:16px;padding:1.5rem}
@@ -104,6 +109,29 @@ footer strong{color:var(--ink);font-size:1.1rem}
 <section id="cases"><div class="wrap">
 <div class="eyebrow">Selected work</div>
 <h2>Case studies</h2>
+
+<article class="case reveal">
+<div class="case-head">
+<div><h3>AI readiness assessment for finance operations</h3>
+<span class="pill">AI adoption</span><span class="pill">Digital transformation</span><span class="pill">Python</span></div>
+<div class="meta"><div>Type<b>Self-initiated</b></div><div>Year<b>2026</b></div><div>Data<b>Synthetic</b></div></div>
+</div>
+<div class="banner"><p>A scoring framework that sorts 10 finance processes into start now, fix first, or leave for later.</p></div>
+<div class="cards">
+<div class="card"><div class="ic">&#9888;</div><h4>Problem</h4><p>AI and automation initiatives often stall because the data, process or people are not ready, and teams pick use cases without a clear way to compare them.</p></div>
+<div class="card"><div class="ic">&#127919;</div><h4>Goal</h4><p>A repeatable, evidence-based method to decide which processes to automate first, and which need groundwork.</p></div>
+<div class="card"><div class="ic">&#9881;</div><h4>Solution</h4><p>A five-dimension readiness score (data, stability, systems, risk, people), a value score, an 18-question questionnaire, and a Python script that classifies processes and draws the matrix.</p></div>
+<div class="card"><div class="ic">&#128200;</div><h4>Outcome</h4><p>In the worked example, 2 of 10 processes are ready to pilot now, 3 need groundwork first, and 4 carry blockers, including payment approval, which should keep a human in control.</p></div>
+</div>
+<div class="figure">
+<img src="https://raw.githubusercontent.com/apsternpeltz/ai-readiness-assessment/main/outputs/matrix.png" alt="Value versus readiness matrix for 10 synthetic finance processes" onerror="this.closest('.figure').querySelector('img').style.display='none'">
+<div>
+<h4>Explore the method</h4>
+<ul><li>Scoring guide and questionnaire</li><li>Synthetic process inventory</li><li>Python scorecard and results</li></ul>
+<a class="btn" href="https://github.com/apsternpeltz/ai-readiness-assessment">View on GitHub</a>
+</div>
+</div>
+</article>
 
 <article class="case reveal">
 <div class="case-head">
