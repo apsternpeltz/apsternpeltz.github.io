@@ -3,69 +3,105 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name | Finance & Business Systems Portfolio</title>
-<meta name="description" content="Portfolio of finance, data and process automation projects.">
+<title>Your Name | Digital Transformation & Process Optimization</title>
+<meta name="description" content="Finance and process professional helping organisations simplify, automate and digitise how they work. Case studies in process optimization and digital transformation.">
 <style>
-:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8}
+:root{--bg:#ffffff;--soft:#f3f6fa;--text:#14213d;--muted:#5b6b82;--accent:#0b5fff;--line:#e2e8f0}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-header,section,footer{max-width:900px;margin:0 auto;padding:2rem 1.25rem}
-nav{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1rem}
-h1{font-size:2.2rem;margin:.2rem 0}
-h2{border-bottom:2px solid var(--card);padding-bottom:.4rem}
-.tagline{color:var(--muted);font-size:1.1rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
-.card{background:var(--card);border-radius:12px;padding:1.1rem}
-.card h3{margin:.2rem 0 .5rem}
-.tags span{display:inline-block;background:var(--bg);color:var(--accent);border-radius:999px;padding:.1rem .6rem;margin:.15rem .2rem 0 0;font-size:.8rem}
-.btn{display:inline-block;background:var(--accent);color:#0f172a;padding:.5rem 1rem;border-radius:8px;font-weight:600;margin-top:.5rem}
-footer{color:var(--muted);font-size:.9rem}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.25rem}
+topbar,.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;flex-wrap:wrap;gap:.5rem}
+.top nav a{margin-left:1.2rem;color:var(--text);font-weight:500}
+.hero{padding:3.5rem 0 2.5rem}
+.hero h1{font-size:2.5rem;line-height:1.2;margin:0 0 1rem;max-width:760px}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:720px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:.65rem 1.2rem;border-radius:8px;font-weight:600;margin:.4rem .5rem 0 0}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+section{padding:2.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.6rem;margin:0 0 1.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.card{background:var(--soft);border-radius:12px;padding:1.2rem}
+.card h3{margin:.1rem 0 .4rem;font-size:1.1rem}
+.tags span{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--accent);border-radius:999px;padding:.1rem .65rem;margin:.2rem .25rem 0 0;font-size:.8rem}
+.case{border:1px solid var(--line);border-radius:14px;padding:1.4rem;margin-bottom:1.2rem}
+.case h3{margin:0 0 .2rem;font-size:1.3rem}
+.label{color:var(--muted);font-size:.85rem;margin-bottom:.8rem}
+.case dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:.5rem 1rem}
+.case dt{font-weight:700}
+.case dd{margin:0}
+@media(max-width:600px){.case dl{grid-template-columns:1fr}.case dt{margin-top:.5rem}}
+footer{padding:2rem 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-<header>
-<h1>Your Name</h1>
-<p class="tagline">Finance professional moving into business systems, data analysis and process automation. Based in Copenhagen, Denmark.</p>
-<nav>
-<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-</nav>
-<a class="btn" href="resume.pdf">Download CV (PDF)</a>
-</header>
+<div class="wrap">
+<div class="top">
+<strong>Your Name</strong>
+<nav><a href="#cases">Case studies</a><a href="#approach">Approach</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div>
 
-<section id="about">
-<h2>About</h2>
-<p>I work in financial controlling and finance operations, with a Bachelor's degree in Business Information Systems and a part-time master's at Copenhagen Business School. I like turning manual finance processes into reliable, automated and well-documented workflows.</p>
+<div class="hero">
+<h1>I help finance and operations teams simplify, automate and digitise how they work.</h1>
+<p>Finance and process professional with a background in financial controlling and a degree in Business Information Systems. I combine process analysis, data and automation to turn messy workflows into measurable improvements. Based in Copenhagen.</p>
+<a class="btn" href="#cases">See case studies</a><a class="btn alt" href="resume.pdf">Download CV</a>
+</div>
+
+<section id="cases">
+<h2>Case studies</h2>
+
+<article class="case">
+<h3>Automating a monthly close reconciliation</h3>
+<div class="label">Process optimization &middot; Self-initiated project on sample data</div>
+<dl>
+<dt>Problem</dt><dd>Month-end reconciliation relied on manual exports, copy-paste and spreadsheet checks, which was slow and error-prone.</dd>
+<dt>Approach</dt><dd>Mapped the as-is process, found the bottlenecks and control points, then built a Python and SQL workflow with automated checks and an exception report.</dd>
+<dt>Result</dt><dd>[Add measured result, e.g. steps removed, hours saved, error types caught]</dd>
+<dt>Tools</dt><dd class="tags"><span>Process mapping</span><span>Python</span><span>SQL</span><span>Controls</span></dd>
+<dt>Links</dt><dd><a href="https://github.com/apsternpeltz">Code and write-up on GitHub</a></dd>
+</dl>
+</article>
+
+<article class="case">
+<h3>Digital roadmap and business case for a finance reporting platform</h3>
+<div class="label">Digital transformation &middot; Self-initiated case</div>
+<dl>
+<dt>Problem</dt><dd>Reporting is spread over disconnected spreadsheets and systems, so numbers are late and hard to trust.</dd>
+<dt>Approach</dt><dd>Assessed current state, defined requirements, compared build, buy and hybrid options, and built a cost-benefit model with risks and a phased rollout plan.</dd>
+<dt>Result</dt><dd>[Add recommendation, payback estimate and rollout plan]</dd>
+<dt>Tools</dt><dd class="tags"><span>Requirements</span><span>Business case</span><span>Roadmap</span><span>Excel</span></dd>
+<dt>Links</dt><dd><a href="https://github.com/apsternpeltz">Write-up on GitHub</a></dd>
+</dl>
+</article>
+
+<article class="case">
+<h3>KPI dashboard for operational and financial performance</h3>
+<div class="label">Data and analytics &middot; Self-initiated project on public data</div>
+<dl>
+<dt>Problem</dt><dd>Leaders need one trusted view of performance, not several competing reports.</dd>
+<dt>Approach</dt><dd>Defined KPIs with stakeholders in mind, cleaned and modelled the data in SQL and Python, and built a dashboard with clear takeaways.</dd>
+<dt>Result</dt><dd>[Add key insight and recommended action]</dd>
+<dt>Tools</dt><dd class="tags"><span>SQL</span><span>Python</span><span>Dashboarding</span><span>KPI design</span></dd>
+<dt>Links</dt><dd><a href="https://github.com/apsternpeltz">Code and write-up on GitHub</a></dd>
+</dl>
+</article>
 </section>
 
-<section id="skills">
-<h2>Skills</h2>
-<div class="tags">
-<span>Financial controlling</span><span>Reporting</span><span>Process improvement</span><span>SQL</span><span>Python</span><span>Excel</span><span>GitHub</span><span>Automation</span>
+<section id="approach">
+<h2>How I work</h2>
+<div class="grid">
+<div class="card"><h3>1. Understand</h3><p>Interview stakeholders, map the as-is process and find where time, cost and risk build up.</p></div>
+<div class="card"><h3>2. Design</h3><p>Define the to-be process, requirements and options, with a business case for each.</p></div>
+<div class="card"><h3>3. Deliver</h3><p>Prototype, automate and document, then plan adoption and change with the people affected.</p></div>
+<div class="card"><h3>4. Measure</h3><p>Track agreed KPIs so the impact is visible and the improvement lasts.</p></div>
 </div>
 </section>
 
-<section id="projects">
-<h2>Projects</h2>
-<div class="grid">
-<article class="card">
-<h3>Project 1: Company Financial Comparison</h3>
-<p>Which companies in a sector improved operating margin most consistently over 5 years, and is it revenue growth or cost control?</p>
-<div class="tags"><span>Python</span><span>pandas</span><span>Finance</span></div>
-<p><a href="https://github.com/apsternpeltz">View on GitHub</a></p>
-</article>
-<article class="card">
-<h3>Project 2: Finance Process Automation</h3>
-<p>Automated a monthly reconciliation and reporting task using sample data, cutting manual steps and error risk.</p>
-<div class="tags"><span>Python</span><span>SQL</span><span>Automation</span></div>
-<p><a href="https://github.com/apsternpeltz">View on GitHub</a></p>
-</article>
-<article class="card">
-<h3>Project 3: Interest Rates &amp; Markets</h3>
-<p>Lagged correlation analysis of rate moves with a clear discussion of its limits.</p>
-<div class="tags"><span>Python</span><span>Data viz</span></div>
-<p><a href="https://github.com/apsternpeltz">View on GitHub</a></p>
-</article>
+<section id="about">
+<h2>About</h2>
+<p>I work in financial controlling and finance operations, where I have seen how much time is lost to manual work and unclear processes. My Business Information Systems degree and my ongoing part-time master's at Copenhagen Business School let me bridge business needs and technology. I now want to work with clients on digital transformation and process optimization.</p>
+<div class="tags">
+<span>Process mapping</span><span>Process improvement</span><span>Business analysis</span><span>Financial controlling</span><span>Requirements</span><span>Business cases</span><span>SQL</span><span>Python</span><span>Automation</span><span>Stakeholder communication</span>
 </div>
 </section>
 
@@ -77,5 +113,6 @@ GitHub: <a href="https://github.com/apsternpeltz">github.com/apsternpeltz</a></p
 </section>
 
 <footer>&copy; 2026 Your Name</footer>
+</div>
 </body>
 </html>
