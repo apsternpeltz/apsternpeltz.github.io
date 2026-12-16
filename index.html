@@ -4,117 +4,190 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andreas Stern-Peltz | Digital Transformation & Process Optimization</title>
-<meta name="description" content="Finance and process professional helping organisations simplify, automate and digitise how they work. Case studies in process optimization and digital transformation.">
+<meta name="description" content="Digital transformation and process optimization. Case studies in finance process automation, system migration and data pipelines.">
 <style>
-:root{--bg:#ffffff;--soft:#f3f6fa;--text:#14213d;--muted:#5b6b82;--accent:#0b5fff;--line:#e2e8f0}
+:root{--navy:#0a1a5c;--navy2:#13287f;--ink:#0f1b3d;--muted:#5a6783;--blue:#1479d4;--soft:#f4f6fa;--line:#e3e8f1;--white:#fff}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:960px;margin:0 auto;padding:0 1.25rem}
-topbar,.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;flex-wrap:wrap;gap:.5rem}
-.top nav a{margin-left:1.2rem;color:var(--text);font-weight:500}
-.hero{padding:3.5rem 0 2.5rem}
-.hero h1{font-size:clamp(1.9rem,4.2vw,2.6rem);line-height:1.2;margin:0 0 1.2rem;max-width:100%;text-wrap:balance}
-.hero p{font-size:1.1rem;color:var(--muted);max-width:100%;text-wrap:pretty}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:.65rem 1.2rem;border-radius:8px;font-weight:600;margin:.4rem .5rem 0 0}
-.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
-section{padding:2.5rem 0;border-top:1px solid var(--line)}
-h2{font-size:1.6rem;margin:0 0 1.2rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
-.card{background:var(--soft);border-radius:12px;padding:1.2rem}
-.card h3{margin:.1rem 0 .4rem;font-size:1.1rem}
-.tags span{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--accent);border-radius:999px;padding:.1rem .65rem;margin:.2rem .25rem 0 0;font-size:.8rem}
-.case{border:1px solid var(--line);border-radius:14px;padding:1.4rem;margin-bottom:1.2rem}
-.case h3{margin:0 0 .2rem;font-size:1.3rem}
-.label{color:var(--muted);font-size:.85rem;margin-bottom:.8rem}
-.case dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:.5rem 1rem}
-.case dt{font-weight:700}
-.case dd{margin:0}
-@media(max-width:600px){.case dl{grid-template-columns:1fr}.case dt{margin-top:.5rem}}
-footer{padding:2rem 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.5rem}
+nav.bar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.bar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.9rem;padding-bottom:.9rem}
+nav.bar strong{font-size:1.05rem}
+nav.bar .links a{color:var(--ink);margin-left:1.4rem;font-weight:500;font-size:.95rem}
+nav.bar .cta{background:var(--blue);color:#fff;padding:.45rem 1rem;border-radius:999px;font-weight:600}
+nav.bar .cta:hover{text-decoration:none;opacity:.9}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 10%,#cfe3ff 0,transparent 45%),radial-gradient(circle at 5% 90%,#dfe6ff 0,transparent 40%),#f8faff}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.55;mask-image:linear-gradient(to bottom,#000 30%,transparent)}
+.hero .wrap{position:relative;padding-top:4.5rem;padding-bottom:4rem}
+.chip{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .8rem;font-size:.8rem;color:var(--muted);margin:0 .4rem .4rem 0}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;margin:1rem 0 1.2rem;letter-spacing:-.02em;text-wrap:balance}
+.hl{color:var(--blue)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:100%;text-wrap:pretty}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:.75rem 1.4rem;border-radius:10px;font-weight:600;margin:.6rem .6rem 0 0}
+.btn:hover{text-decoration:none;opacity:.92}
+.btn.alt{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:2.5rem}
+.stat{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:1.2rem 1.3rem;position:relative;overflow:hidden}
+.stat:after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border:18px solid rgba(255,255,255,.07);border-radius:50%}
+.stat b{display:block;font-size:2rem;line-height:1.1}
+.stat span{font-size:.85rem;opacity:.8}
+section{padding:4rem 0}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:700}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.3rem 0 1.5rem;letter-spacing:-.01em}
+.case{margin-bottom:4rem}
+.case-head{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:flex-end}
+.case-head h3{font-size:1.7rem;margin:.3rem 0;line-height:1.2;max-width:620px}
+.meta{display:flex;gap:2rem;font-size:.85rem;color:var(--muted)}
+.meta b{display:block;color:var(--ink);font-size:.95rem}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.1rem .7rem;font-size:.78rem;margin:.2rem .3rem .2rem 0;color:var(--ink);background:#fff}
+.banner{margin:1.4rem 0;border-radius:18px;min-height:190px;padding:2rem;color:#fff;position:relative;overflow:hidden;display:flex;align-items:flex-end;background:linear-gradient(135deg,var(--navy) 0,var(--navy2) 60%,#2a46b8 100%)}
+.banner:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:36px 36px;transform:skewY(-6deg) scale(1.4)}
+.banner:after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(80,150,255,.55),transparent 70%)}
+.banner p{position:relative;z-index:1;margin:0;font-size:1.25rem;max-width:560px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--soft);border-radius:14px;padding:1.3rem}
+.card h4{margin:0 0 .4rem;color:var(--blue);font-size:1rem}
+.card p{margin:0;font-size:.92rem;color:var(--muted)}
+.card .ic{font-size:1.4rem}
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem}
+@media(max-width:760px){.about-grid{grid-template-columns:1fr}nav.bar .links a:not(.cta){display:none}}
+.panel{background:var(--soft);border-radius:16px;padding:1.5rem}
+.panel h4{margin:.2rem 0 .6rem}
+.panel ul{margin:0 0 1rem;padding-left:1.1rem;color:var(--muted);font-size:.92rem}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.step{border:1px solid var(--line);border-radius:14px;padding:1.3rem;background:#fff}
+.step:before{counter-increment:s;content:"0" counter(s);font-weight:800;color:var(--blue);font-size:1.4rem;display:block}
+.step h4{margin:.2rem 0}.step p{margin:0;color:var(--muted);font-size:.92rem}
+.cta-band{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:22px;padding:3rem 2rem;position:relative;overflow:hidden}
+.cta-band:after{content:"";position:absolute;right:-80px;bottom:-80px;width:300px;height:300px;border-radius:50%;border:40px solid rgba(255,255,255,.07)}
+.cta-band h2{margin-top:0;position:relative;z-index:1}
+.cta-band p,.cta-band .btn{position:relative;z-index:1}
+.cta-band .btn.alt{background:transparent;color:#fff;border-color:#fff}
+footer{background:var(--soft);margin-top:4rem;padding:2.5rem 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5rem}
+footer strong{color:var(--ink);font-size:1.1rem}
+.reveal{opacity:0;transform:translateY(18px);transition:all .6s ease}
+.reveal.in{opacity:1;transform:none}
 </style>
 </head>
 <body>
-<div class="wrap">
-<div class="top">
+
+<nav class="bar"><div class="wrap">
 <strong>Andreas Stern-Peltz</strong>
-<nav><a href="#cases">Case studies</a><a href="#approach">Approach</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-</div>
+<div class="links"><a href="#cases">Case studies</a><a href="#approach">Approach</a><a href="#about">About</a><a href="#contact" class="cta">Get in touch</a></div>
+</div></nav>
 
-<div class="hero">
-<h1>I HELP TEAMS SIMPLIFY, AUTOMATE AND DIGITISE HOW THEY WORK.</h1>
-<p>Finance and process professional with a background in financial controlling, a Bachelor's in Business Information Systems and a Master's in Business Administration &amp; Digital Business. I combine process analysis, data and automation to turn messy workflows into measurable improvements. Based in Copenhagen.</p>
+<header class="hero"><div class="wrap">
+<span class="chip">Digital Transformation at KAB (part time)</span><span class="chip">MSc Digital Business, CBS</span><span class="chip">Copenhagen</span>
+<h1>I help teams <span class="hl">simplify</span>, <span class="hl">automate</span> and <span class="hl">digitise</span> how they work.</h1>
+<p class="lead">Finance and process professional with a background in finance operations, a Bachelor's in Business Information Systems and a Master's in Business Administration &amp; Digital Business. I combine process analysis, data and automation to turn messy workflows into measurable improvements.</p>
 <a class="btn" href="#cases">See case studies</a><a class="btn alt" href="resume.pdf">Download CV</a>
+<div class="stats">
+<div class="stat"><b>~90%</b><span>less processing time on a core finance process</span></div>
+<div class="stat"><b>3</b><span>roles across fund operations, data and banking</span></div>
+<div class="stat"><b>Python &middot; SQL</b><span>plus Power Platform and Power BI</span></div>
 </div>
+</div></header>
 
-<section id="cases">
+<section id="cases"><div class="wrap">
+<div class="eyebrow">Selected work</div>
 <h2>Case studies</h2>
 
-<article class="case">
-<h3>Automating a monthly close reconciliation</h3>
-<div class="label">Process optimization &middot; Self-initiated project on sample data</div>
-<dl>
-<dt>Problem</dt><dd>Month-end reconciliation relied on manual exports, copy-paste and spreadsheet checks, which was slow and error-prone.</dd>
-<dt>Approach</dt><dd>Mapped the as-is process, found the bottlenecks and control points, then built a Python and SQL workflow with automated checks and an exception report.</dd>
-<dt>Result</dt><dd>[Add measured result, e.g. steps removed, hours saved, error types caught]</dd>
-<dt>Tools</dt><dd class="tags"><span>Process mapping</span><span>Python</span><span>SQL</span><span>Controls</span></dd>
-<dt>Links</dt><dd><a href="https://github.com/apsternpeltz">Code and write-up on GitHub</a></dd>
-</dl>
-</article>
-
-<article class="case">
-<h3>Digital roadmap and business case for a finance reporting platform</h3>
-<div class="label">Digital transformation &middot; Self-initiated case</div>
-<dl>
-<dt>Problem</dt><dd>Reporting is spread over disconnected spreadsheets and systems, so numbers are late and hard to trust.</dd>
-<dt>Approach</dt><dd>Assessed current state, defined requirements, compared build, buy and hybrid options, and built a cost-benefit model with risks and a phased rollout plan.</dd>
-<dt>Result</dt><dd>[Add recommendation, payback estimate and rollout plan]</dd>
-<dt>Tools</dt><dd class="tags"><span>Requirements</span><span>Business case</span><span>Roadmap</span><span>Excel</span></dd>
-<dt>Links</dt><dd><a href="https://github.com/apsternpeltz">Write-up on GitHub</a></dd>
-</dl>
-</article>
-
-<article class="case">
-<h3>KPI dashboard for operational and financial performance</h3>
-<div class="label">Data and analytics &middot; Self-initiated project on public data</div>
-<dl>
-<dt>Problem</dt><dd>Leaders need one trusted view of performance, not several competing reports.</dd>
-<dt>Approach</dt><dd>Defined KPIs with stakeholders in mind, cleaned and modelled the data in SQL and Python, and built a dashboard with clear takeaways.</dd>
-<dt>Result</dt><dd>[Add key insight and recommended action]</dd>
-<dt>Tools</dt><dd class="tags"><span>SQL</span><span>Python</span><span>Dashboarding</span><span>KPI design</span></dd>
-<dt>Links</dt><dd><a href="https://github.com/apsternpeltz">Code and write-up on GitHub</a></dd>
-</dl>
-</article>
-</section>
-
-<section id="approach">
-<h2>How I work</h2>
-<div class="grid">
-<div class="card"><h3>1. Understand</h3><p>Interview stakeholders, map the as-is process and find where time, cost and risk build up.</p></div>
-<div class="card"><h3>2. Design</h3><p>Define the to-be process, requirements and options, with a business case for each.</p></div>
-<div class="card"><h3>3. Deliver</h3><p>Prototype, automate and document, then plan adoption and change with the people affected.</p></div>
-<div class="card"><h3>4. Measure</h3><p>Track agreed KPIs so the impact is visible and the improvement lasts.</p></div>
+<article class="case reveal">
+<div class="case-head">
+<div><h3>Redesigning monthly management fee calculations</h3>
+<span class="pill">Process optimization</span><span class="pill">Automation</span><span class="pill">Finance operations</span></div>
+<div class="meta"><div>Role<b>Process owner</b></div><div>Period<b>2023&ndash;2026</b></div><div>Sector<b>Fund management</b></div></div>
 </div>
-</section>
+<div class="banner"><p>Processing time cut by about 90%, with manual handling errors eliminated.</p></div>
+<div class="cards">
+<div class="card"><div class="ic">&#9888;</div><h4>Problem</h4><p>Monthly management fee calculations depended on manual steps, which was slow and prone to errors.</p></div>
+<div class="card"><div class="ic">&#127919;</div><h4>Goal</h4><p>A standardised, reliable fee process with clear ownership and handovers.</p></div>
+<div class="card"><div class="ic">&#9881;</div><h4>Solution</h4><p>Redesigned the process end to end with Power Query and Power Automate, standardised workflows, and reconciled inputs between portfolio management and back-office systems.</p></div>
+<div class="card"><div class="ic">&#128200;</div><h4>Outcome</h4><p>About 90% shorter processing time, no manual handling errors, and stronger data integrity and audit robustness.</p></div>
+</div>
+</article>
 
-<section id="about">
+<article class="case reveal">
+<div class="case-head">
+<div><h3>Trade finance system migration: data cleaning and validation</h3>
+<span class="pill">System migration</span><span class="pill">Data quality</span><span class="pill">Governance</span></div>
+<div class="meta"><div>Role<b>Client services</b></div><div>Period<b>2020&ndash;2022</b></div><div>Sector<b>Banking</b></div></div>
+</div>
+<div class="banner"><p>Accurate data from legacy systems into a new trade finance platform.</p></div>
+<div class="cards">
+<div class="card"><div class="ic">&#9888;</div><h4>Problem</h4><p>A major migration had to move large datasets from legacy systems without breaking fees, commissions or accounting.</p></div>
+<div class="card"><div class="ic">&#127919;</div><h4>Goal</h4><p>Transfer data accurately and set data quality practices for the new platform.</p></div>
+<div class="card"><div class="ic">&#9881;</div><h4>Solution</h4><p>Cleaned, mapped and validated datasets, found and corrected inconsistencies, and helped define standard data quality practices.</p></div>
+<div class="card"><div class="ic">&#128200;</div><h4>Outcome</h4><p>Better downstream fee, commission and accounting accuracy, and a more reliable process on the new platform.</p></div>
+</div>
+</article>
+
+<article class="case reveal">
+<div class="case-head">
+<div><h3>Stabilising automated data pipelines</h3>
+<span class="pill">Data</span><span class="pill">Python</span><span class="pill">Operational analytics</span></div>
+<div class="meta"><div>Role<b>Data analyst</b></div><div>Period<b>2022&ndash;2023</b></div><div>Sector<b>Public sector</b></div></div>
+</div>
+<div class="banner"><p>Fewer manual interventions and more reliable automated workflows.</p></div>
+<div class="cards">
+<div class="card"><div class="ic">&#9888;</div><h4>Problem</h4><p>Business-critical data processing relied on legacy scripts that needed frequent manual intervention.</p></div>
+<div class="card"><div class="ic">&#127919;</div><h4>Goal</h4><p>Reliable, consistent data for internal modelling and forecasting.</p></div>
+<div class="card"><div class="ic">&#9881;</div><h4>Solution</h4><p>Optimised legacy scripts, standardised transformation logic across datasets, and maintained and debugged critical processes.</p></div>
+<div class="card"><div class="ic">&#128200;</div><h4>Outcome</h4><p>Less manual work, higher operational reliability, and consistent, usable datasets.</p></div>
+</div>
+</article>
+</div></section>
+
+<section id="approach" style="background:var(--soft)"><div class="wrap">
+<div class="eyebrow">Method</div>
+<h2>How I work</h2>
+<div class="steps">
+<div class="step"><h4>Understand</h4><p>Interview stakeholders, map the as-is process and find where time, cost and risk build up.</p></div>
+<div class="step"><h4>Design</h4><p>Define the to-be process, requirements and options, with a business case for each.</p></div>
+<div class="step"><h4>Deliver</h4><p>Prototype, automate and document, then plan adoption and change with the people affected.</p></div>
+<div class="step"><h4>Measure</h4><p>Track agreed KPIs so the impact is visible and the improvement lasts.</p></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="eyebrow">Profile</div>
 <h2>About</h2>
-<p>I work part time at KAB, where I support digital transformation. Before that, I spent several years in financial controlling and finance operations, where I saw how much time and money is lost to manual work, disconnected systems and unclear processes.</p>
+<div class="about-grid">
+<div>
+<p>I work part time at KAB, where I support digital transformation. Before that, I spent several years in finance operations, where I saw how much time and money is lost to manual work, disconnected systems and unclear processes.</p>
 <p>My Bachelor's in Business Information Systems and my Master's in Business Administration &amp; Digital Business at Copenhagen Business School let me work between the business and technology sides. I can talk to finance and operations teams about controls and reporting, and I can build the SQL and Python automation that makes an improvement real.</p>
 <p>I'm looking to join a consulting team where I can help clients map how work really gets done, find where it breaks, and design simpler, digital ways of working that people actually adopt.</p>
-<div class="tags">
-<span>Digital transformation</span><span>Process mapping</span><span>Process improvement</span><span>Business analysis</span><span>Financial controlling</span><span>Requirements</span><span>Business cases</span><span>SQL</span><span>Python</span><span>Automation</span><span>Stakeholder communication</span>
 </div>
-</section>
-
-<section id="contact">
-<h2>Contact</h2>
-<p>Email: <a href="mailto:andreas.sternpeltz@gmail.com">andreas.sternpeltz@gmail.com</a><br>
-LinkedIn: <a href="https://www.linkedin.com/in/andreas-stern-peltz-68aa14113/">linkedin.com/in/andreas.stern-peltz</a><br>
-GitHub: <a href="https://github.com/apsternpeltz">github.com/apsternpeltz</a></p>
-</section>
-
-<footer>&copy; 2026 Andreas Stern-Peltz</footer>
+<div class="panel">
+<h4>Skills</h4>
+<div><span class="pill">Process mapping</span><span class="pill">Process improvement</span><span class="pill">Business analysis</span><span class="pill">Requirements</span><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">Power Query</span><span class="pill">Power Automate</span><span class="pill">Power BI</span><span class="pill">Tableau</span><span class="pill">Excel</span><span class="pill">AI-assisted development</span></div>
+<h4 style="margin-top:1.2rem">Education</h4>
+<ul><li>MSc Business Administration &amp; Digital Business, Copenhagen Business School</li><li>Bachelor in Business and Information Systems, RMIT</li></ul>
+<h4>Certificates</h4>
+<ul style="margin:0"><li>SAP Professional Fundamentals</li><li>Agile Project Management</li></ul>
 </div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="cta-band">
+<h2>Let's talk about digital transformation</h2>
+<p>I'm open to consulting roles in digital transformation and process optimization.</p>
+<a class="btn" href="mailto:andreas.sternpeltz@gmail.com">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/andreas-stern-peltz-68aa14113/">LinkedIn</a><a class="btn alt" href="https://github.com/apsternpeltz">GitHub</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div><strong>Andreas Stern-Peltz</strong><br>Copenhagen, Denmark</div>
+<div>andreas.sternpeltz@gmail.com<br>&copy; 2026 Andreas Stern-Peltz</div>
+</div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
