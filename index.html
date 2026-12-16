@@ -20,15 +20,20 @@ nav.bar .cta{background:var(--blue);color:#fff;padding:.45rem 1rem;border-radius
 nav.bar .cta:hover{text-decoration:none;opacity:.9}
 .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 10%,#cfe3ff 0,transparent 45%),radial-gradient(circle at 5% 90%,#dfe6ff 0,transparent 40%),#f8faff}
 .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.55;mask-image:linear-gradient(to bottom,#000 30%,transparent)}
-.hero .wrap{position:relative;padding-top:4.5rem;padding-bottom:4rem}
+.hero .wrap{position:relative;padding-top:4rem;padding-bottom:4rem}
+.hero-grid{display:grid;grid-template-columns:1fr 270px;gap:3rem;align-items:center}
+.photo{position:relative;width:100%;max-width:270px;justify-self:center}
+.photo:before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:28px;background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#2a46b8)}
+.photo:after{content:"";position:absolute;left:-26px;bottom:-26px;width:90px;height:90px;border-radius:50%;border:14px solid rgba(20,121,212,.18)}
+.photo img{position:relative;z-index:1;display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px;border:4px solid #fff;box-shadow:0 18px 40px rgba(10,26,92,.25)}
 .chip{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .8rem;font-size:.8rem;color:var(--muted);margin:0 .4rem .4rem 0}
-.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;margin:1rem 0 1.2rem;letter-spacing:-.02em;text-wrap:balance}
+.hero h1{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;margin:1rem 0 1.2rem;letter-spacing:-.01em;text-wrap:balance;text-transform:uppercase}
 .hl{color:var(--blue)}
-.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:100%;text-wrap:pretty}
+.hero p.lead{font-size:1.1rem;color:var(--muted);max-width:100%;text-wrap:pretty}
 .btn{display:inline-block;background:var(--blue);color:#fff;padding:.75rem 1.4rem;border-radius:10px;font-weight:600;margin:.6rem .6rem 0 0}
 .btn:hover{text-decoration:none;opacity:.92}
 .btn.alt{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:2.5rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:2.8rem}
 .stat{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:1.2rem 1.3rem;position:relative;overflow:hidden}
 .stat:after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border:18px solid rgba(255,255,255,.07);border-radius:50%}
 .stat b{display:block;font-size:2rem;line-height:1.1}
@@ -52,7 +57,7 @@ h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.3rem 0 1.5rem;letter-spacing:-.01e
 .card p{margin:0;font-size:.92rem;color:var(--muted)}
 .card .ic{font-size:1.4rem}
 .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem}
-@media(max-width:760px){.about-grid{grid-template-columns:1fr}nav.bar .links a:not(.cta){display:none}}
+@media(max-width:760px){.about-grid{grid-template-columns:1fr}.hero-grid{grid-template-columns:1fr}.photo{order:-1;max-width:200px;margin-bottom:1rem}nav.bar .links a:not(.cta){display:none}}
 .panel{background:var(--soft);border-radius:16px;padding:1.5rem}
 .panel h4{margin:.2rem 0 .6rem}
 .panel ul{margin:0 0 1rem;padding-left:1.1rem;color:var(--muted);font-size:.92rem}
@@ -80,10 +85,15 @@ footer strong{color:var(--ink);font-size:1.1rem}
 </div></nav>
 
 <header class="hero"><div class="wrap">
+<div class="hero-grid">
+<div>
 <span class="chip">Digital Transformation at KAB (part time)</span><span class="chip">MSc Digital Business, CBS</span><span class="chip">Copenhagen</span>
 <h1>I help teams <span class="hl">simplify</span>, <span class="hl">automate</span> and <span class="hl">digitise</span> how they work.</h1>
 <p class="lead">Finance and process professional with a background in finance operations, a Bachelor's in Business Information Systems and a Master's in Business Administration &amp; Digital Business. I combine process analysis, data and automation to turn messy workflows into measurable improvements.</p>
 <a class="btn" href="#cases">See case studies</a><a class="btn alt" href="resume.pdf">Download CV</a>
+</div>
+<div class="photo"><img src="profile.jpg" alt="Andreas Stern-Peltz" onerror="this.closest('.photo').style.display='none'"></div>
+</div>
 <div class="stats">
 <div class="stat"><b>~90%</b><span>less processing time on a core finance process</span></div>
 <div class="stat"><b>3</b><span>roles across fund operations, data and banking</span></div>
