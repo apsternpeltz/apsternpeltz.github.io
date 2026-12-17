@@ -114,6 +114,30 @@ footer strong{color:var(--ink);font-size:1.1rem}
 
 <article class="case reveal">
 <div class="case-head">
+<div><h3>Retention and deletion gap analysis for a fund data warehouse</h3>
+<span class="pill">Data governance</span><span class="pill">Business analysis</span><span class="pill">SQL</span></div>
+<div class="meta"><div>Type<b>Self-initiated</b></div><div>Year<b>2026</b></div><div>Data<b>Synthetic</b></div></div>
+</div>
+<div class="banner"><p>12 of 50 synthetic investors are past their retention date, and their data still sits in 576 reporting rows.</p></div>
+<div class="cards">
+<div class="card"><div class="ic">&#9888;</div><h4>Problem</h4><p>A monthly reporting copy keeps investor names and emails after the relationship has ended. Nothing deletes them when the retention period runs out, and two retention rules start their clocks on different dates.</p></div>
+<div class="card"><div class="ic">&#127919;</div><h4>Goal</h4><p>Find which personal data is overdue and where it still sits, then turn the findings into a decision and requirements a delivery team can act on.</p></div>
+<div class="card"><div class="ic">&#9881;</div><h4>Solution</h4><p>Three SQL queries on a synthetic warehouse with a retention rules table and a lineage table. A decision paper compares three options, and a requirements document adds acceptance criteria, a control matrix and test cases.</p></div>
+<div class="card"><div class="ic">&#128200;</div><h4>Outcome</h4><p>12 investors are past the 5-year anti-money-laundering point. For 10 ended investors, the bookkeeping clock runs 5 to 349 days longer, which leaves a window where identity data is due for deletion but transactions must stay. The paper recommends pseudonymising the link.</p></div>
+</div>
+<div class="figure" style="grid-template-columns:1fr">
+<div>
+<h4>Explore the analysis</h4>
+<ul><li>SQL queries and a synthetic database builder</li><li>Decision paper with options and recommendation</li><li>Requirements, acceptance criteria, controls and tests</li></ul>
+<a class="btn" href="https://github.com/apsternpeltz/fund-data-retention-analysis">View on GitHub</a>
+<a class="btn alt" href="https://github.com/apsternpeltz/fund-data-retention-analysis/blob/main/docs/one_pager.md">Read the decision paper</a>
+<a class="btn alt" href="https://github.com/apsternpeltz/fund-data-retention-analysis/blob/main/docs/requirements.md">See the requirements</a>
+</div>
+</div>
+</article>
+
+<article class="case reveal">
+<div class="case-head">
 <div><h3>AI readiness assessment for finance operations</h3>
 <span class="pill">AI adoption</span><span class="pill">Digital transformation</span><span class="pill">Python</span></div>
 <div class="meta"><div>Type<b>Self-initiated</b></div><div>Year<b>2026</b></div><div>Data<b>Synthetic</b></div></div>
